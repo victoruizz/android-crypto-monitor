@@ -1,6 +1,5 @@
-package com.github.victoruizz.crypto_monitor.model
+package com.github.victoruizz.crypto_monitor.service
 
-import com.github.victoruizz.crypto_monitor.service.MercadoBitcoinService
 import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
